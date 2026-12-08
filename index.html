@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>智域星河工作室 | Building Software. Creating Possibilities.</title>
+    <meta
+      name="description"
+      content="智域星河工作室专注于软件研发、AI 应用、SaaS 产品与企业数字化解决方案，为个人和企业打造简单、高效、可靠的数字化产品。"
+    />
+    <meta
+      name="keywords"
+      content="智域星河工作室,软件研发,AI应用开发,SaaS产品,企业数字化解决方案,软件定制开发"
+    />
+    <meta property="og:title" content="智域星河工作室 | 专注软件研发与 AI 技术创新" />
+    <meta
+      property="og:description"
+      content="专注软件研发与 AI 技术创新，为个人和企业打造简单、高效、可靠的数字化产品与解决方案。"
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      try {
+        var raw = localStorage.getItem('hpwit-studio-storage');
+        var theme = 'system';
+        if (raw) {
+          var parsed = JSON.parse(raw);
+          if (parsed && parsed.state && parsed.state.theme && parsed.version >= 2) {
+            theme = parsed.state.theme;
+          }
+        }
+        var isDark =
+          theme === 'dark' ||
+          (theme === 'system' &&
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (isDark) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-white text-slate-900 dark:bg-[#090d16] dark:text-slate-100 antialiased selection:bg-blue-600/15 selection:text-blue-600 dark:selection:bg-blue-500/30 dark:selection:text-blue-300">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
